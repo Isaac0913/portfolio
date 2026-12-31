@@ -1,4 +1,4 @@
-![Isaac Chong, Software Engineer](public/og.jpg)
+[![Isaac Chong, Software Engineer](public/og.jpg)](https://portfolio-henna-six-57.vercel.app)
 
 # Hi, I'm Isaac
 
@@ -6,7 +6,7 @@ I'm a software engineer based in Kuala Lumpur, Malaysia. I build web and mobile 
 
 I'm finishing my degree in Software Engineering at Asia Pacific University, and I'm **open to full-time roles**.
 
-[Email me](mailto:isaacchong0913@gmail.com) · [Résumé (PDF)](public/isaac-chong-resume.pdf) · [GitHub](https://github.com/Isaac0913)
+**[See my portfolio](https://portfolio-henna-six-57.vercel.app)** · [Email me](mailto:isaacchong0913@gmail.com) · [Résumé (PDF)](public/isaac-chong-resume.pdf) · [GitHub](https://github.com/Isaac0913)
 
 ## Projects
 
