@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" data-world="surface">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Isaac Chong, Software Engineer</title>
+    <meta name="description" content="Isaac Chong, software engineer. Projects, stack, experience and how to get in touch." />
+    <meta property="og:title" content="Isaac Chong, Software Engineer" />
+    <meta property="og:description" content="Projects, stack, experience and how to get in touch." />
+    <meta property="og:type" content="website" />
+    <!-- Before deploying, replace https://your-domain.example with the real address: shared links need the full URL. -->
+    <meta property="og:url" content="https://your-domain.example/" />
+    <meta property="og:image" content="https://your-domain.example/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Isaac Chong, in wide white capitals over a braid of coloured glass strands" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#021416" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="loader" id="loader" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <canvas class="loader__field" aria-hidden="true"></canvas>
+      <span class="loader__name d" aria-hidden="true">Isaac Chong</span>
+      <noscript><style>.loader{display:none!important}</style></noscript>
+    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <canvas id="world" aria-hidden="true"></canvas>
+
+    <header class="site-nav">
+      <a class="nav-mark d" href="#hero" aria-label="Isaac Chong, back to top">Isaac Chong</a>
+      <nav class="nav-primary" aria-label="Primary">
+        <ul class="nav-links" role="list">
+          <li><a href="#about" data-nav="about">About</a></li>
+          <li><a href="#stack" data-nav="stack">Stack</a></li>
+          <li><a href="#projects" data-nav="projects">Projects</a></li>
+          <li><a href="#experience" data-nav="experience">Experience</a></li>
+          <li><a href="#contact" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <div class="nav-menu" id="nav-menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+        <ul class="nav-menu__links" role="list">
+          <li><a class="d" href="#about" data-nav="about">About</a></li>
+          <li><a class="d" href="#stack" data-nav="stack">Stack</a></li>
+          <li><a class="d" href="#projects" data-nav="projects">Projects</a></li>
+          <li><a class="d" href="#experience" data-nav="experience">Experience</a></li>
+          <li><a class="d" href="#contact" data-nav="contact">Contact</a></li>
+        </ul>
+        <p class="nav-menu__foot">Software Engineer. Open to full-time roles.</p>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="hero" aria-labelledby="hero-name">
+        <div class="body hero">
+          <h1 class="hero__name d" id="hero-name">
+            <span class="visually-hidden">Isaac Chong</span>
+            <span class="hero__line" aria-hidden="true"><span class="ltr" data-depth="0.35">I</span><span class="ltr" data-depth="0.8">s</span><span class="ltr" data-depth="0.1">a</span><span class="ltr" data-depth="0.6">a</span><span class="ltr" data-depth="1">c</span></span>
+            <span class="hero__line" aria-hidden="true"><span class="ltr" data-depth="0.7">C</span><span class="ltr" data-depth="0.2">h</span><span class="ltr" data-depth="0.9">o</span><span class="ltr" data-depth="0.45">n</span><span class="ltr" data-depth="0">g</span></span>
+          </h1>
+          <div class="hero__strip" data-exit>
+            <p class="hero__role">Software Engineer</p>
+            <p class="hero__lede">I build web and mobile apps end to end, and test them like someone who started in QA.</p>
+            <div class="hero__actions">
+              <a class="btn btn--solid" id="cta-projects" href="#projects" data-magnetic><span class="btn__label">View projects</span></a>
+              <a class="btn" id="cta-contact" href="#contact" data-magnetic><span class="btn__label">Get in touch</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" aria-labelledby="about-title">
+        <div class="body about">
+          <h2 class="d fit" id="about-title" data-stretch="snap">
+            <span class="fit__line" data-exit>Software</span>
+            <span class="fit__line" data-exit>that feels</span>
+            <span class="fit__line" data-exit>instant.</span>
+          </h2>
+          <div class="about__copy">
+            <p class="lead" data-exit>I'm Isaac, a software engineer based in Ampang, Kuala Lumpur. In four years of coding I've built an attendance system, the backend of a live coding game, machine learning models and a 3D city.</p>
+            <p data-exit>I like the bugs that only show up when real people use a product. Testing taught me to find them, engineering lets me fix them. Right now I'm learning to work with AI properly: let it speed me up, and check everything it makes.</p>
+          </div>
+          <dl class="about__facts" data-exit>
+            <div><dt>Focus</dt><dd>Full-stack web and mobile</dd></div>
+            <div><dt>Status</dt><dd>Open to full-time roles</dd></div>
+            <div><dt>Speaks</dt><dd>Mandarin, English, Malay, Cantonese</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="stack" aria-labelledby="stack-title">
+        <div class="body stack">
+          <h2 class="d fit" id="stack-title" data-stretch="weave">
+            <span class="fit__line" data-exit>The layers</span>
+            <span class="fit__line" data-exit>I build with.</span>
+          </h2>
+          <ul class="stack__rows" role="list">
+            <li data-strand="0" data-exit>
+              <h3><button class="d" type="button" aria-pressed="false">Languages</button></h3>
+              <p>TypeScript, Python, Java, SQL</p>
+            </li>
+            <li data-strand="1" data-exit>
+              <h3><button class="d" type="button" aria-pressed="false">Frontend</button></h3>
+              <p>React, Three.js, CSS</p>
+            </li>
+            <li data-strand="2" data-exit>
+              <h3><button class="d" type="button" aria-pressed="false">Backend</button></h3>
+              <p>Node.js, REST and GraphQL, PostgreSQL</p>
+            </li>
+            <li data-strand="3" data-exit>
+              <h3><button class="d" type="button" aria-pressed="false">Cloud and DevOps</button></h3>
+              <p>Docker, AWS, CI/CD</p>
+            </li>
+            <li data-strand="4" data-exit>
+              <h3><button class="d" type="button" aria-pressed="false">Tools</button></h3>
+              <p>Git, Figma, Linux</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Projects are rendered from src/data/projects.ts -->
+      <section id="projects" aria-labelledby="projects-title">
+        <div class="body projects">
+          <h2 class="d" id="projects-title">Selected projects</h2>
+          <ol class="project-list" role="list"></ol>
+          <div class="projects__controls">
+            <button class="btn btn--icon" type="button" data-project-step="-1" aria-label="Previous project" data-magnetic>
+              <svg class="btn__label" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" /></svg>
+            </button>
+            <button class="btn btn--icon" type="button" data-project-step="1" aria-label="Next project" data-magnetic>
+              <svg class="btn__label" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 5v14M5.5 12.5 12 19l6.5-6.5" /></svg>
+            </button>
+            <p class="projects__position"></p>
+            <span class="visually-hidden" id="project-status" role="status"></span>
+          </div>
+          <noscript><p>This list needs JavaScript. Write to me and I will send the projects over.</p></noscript>
+        </div>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <div class="body experience">
+          <h2 class="d fit" id="experience-title" data-stretch="press"><span class="fit__line" data-exit>Experience</span></h2>
+          <ol class="exp-list" role="list">
+            <li data-exp-index="0" tabindex="0" data-exit>
+              <h3 class="d">Software Engineer</h3>
+              <p class="exp__where">Internship at Dot Dash Tech, January to April 2026</p>
+              <p class="exp__what">Joined as a tester, then moved to development. Revamped the whole mobile interface in Flutter and wrote backend APIs in Go for an upcoming product.</p>
+            </li>
+            <li data-exp-index="1" tabindex="0" data-exit>
+              <h3 class="d">Software Engineer</h3>
+              <p class="exp__where">Part-time at Golden Destination, 2024</p>
+              <p class="exp__what">Stayed on after my internship. Maintained the travel company’s Ruby on Rails system and added new staff roles, each with its own part of it.</p>
+            </li>
+            <li data-exp-index="2" tabindex="0" data-exit>
+              <h3 class="d">Software Tester</h3>
+              <p class="exp__where">Internship at Golden Destination, 2024</p>
+              <p class="exp__what">Tested the staging sites before each release and reported bugs with the steps to repeat them and a suggested fix.</p>
+            </li>
+            <li data-exp-index="3" tabindex="0" data-exit>
+              <h3 class="d">Education</h3>
+              <p class="exp__where">BSc Software Engineering, Asia Pacific University, 2025 to 2027</p>
+              <p class="exp__what">Follows a Diploma in ICT with a specialism in Data Analytics, 2022 to 2024.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <div class="body contact">
+          <h2 class="d fit" id="contact-title" data-stretch="bloom">
+            <span class="fit__line" data-exit>Let's build</span>
+            <span class="fit__line" data-exit>something.</span>
+          </h2>
+          <p class="lead">Hiring for a software role? Send a note about the team and the problem, and I will get back to you.</p>
+          <div class="contact__mail">
+            <!-- The copy button reads the address from this link, so edit it only here. -->
+            <a class="contact__email" id="contact-email" href="mailto:isaacchong0913@gmail.com">isaacchong0913@gmail.com</a>
+            <button class="btn btn--ink" type="button" id="copy-email" data-magnetic><span class="btn__label">Copy email</span></button>
+            <span class="visually-hidden" id="copy-status" role="status"></span>
+          </div>
+          <ul class="contact__links" role="list">
+            <li><a href="https://github.com/Isaac0913" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="./isaac-chong-resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Isaac Chong</p>
+      <p>Built with Three.js, GSAP and TypeScript</p>
+      <a href="#hero">Back to top</a>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

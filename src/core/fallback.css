@@ -1,0 +1,82 @@
+/* No script: nothing draws the worlds, so each section sits on its own solid ground. */
+html:not(.js) :is(main > section, .site-footer) {
+  background: var(--ground);
+}
+html:not(.js) #contact {
+  padding-top: var(--travel);
+}
+html:not(.js) #copy-email {
+  display: none;
+}
+
+/* No WebGL: every section paints its own light. */
+html.no-webgl {
+  --travel: 0px;
+}
+html.no-webgl #world {
+  display: none;
+}
+html.no-webgl section {
+  position: relative;
+  overflow: clip;
+}
+html.no-webgl :is(#about, #stack, #projects, #experience, #contact) {
+  padding-top: 0;
+}
+html.no-webgl .projects {
+  padding-block: 18svh;
+}
+/* Glows stay clear of the section edges, where the grounds meet. */
+html.no-webgl #hero {
+  background:
+    linear-gradient(104deg, transparent 52%, rgb(201 247 234 / 0.2) 58%, transparent 63%, rgb(201 247 234 / 0.13) 70%, transparent 78%),
+    radial-gradient(40% 46% at 88% 46%, rgb(255 107 74 / 0.5), transparent 70%),
+    radial-gradient(80% 90% at 74% 22%, #117569, transparent 72%),
+    linear-gradient(180deg, #053432, #021416 70%, #03201d);
+}
+html.no-webgl #about {
+  background:
+    radial-gradient(56% 58% at 4% 46%, #1b8070, transparent 72%),
+    radial-gradient(38% 32% at 30% 68%, rgb(255 178 122 / 0.4), transparent 72%),
+    linear-gradient(180deg, #03201d, #06443c 50%, #2a0a10);
+}
+html.no-webgl #stack {
+  background:
+    radial-gradient(52% 58% at 98% 44%, #c8323a, transparent 72%),
+    radial-gradient(40% 32% at 78% 70%, rgb(255 178 122 / 0.38), transparent 72%),
+    linear-gradient(180deg, #2a0a10, #5e1520 50%, #030c1c);
+}
+html.no-webgl #projects {
+  background:
+    radial-gradient(70% 22% at 90% 26%, #1b699f, transparent 72%),
+    radial-gradient(60% 24% at 8% 66%, rgb(47 201 180 / 0.42), transparent 72%),
+    linear-gradient(180deg, #030c1c, #0a2a4a 50%, #2a0f01);
+}
+html.no-webgl #experience {
+  background:
+    radial-gradient(52% 58% at 2% 46%, #b06c08, transparent 72%),
+    radial-gradient(34% 30% at 28% 72%, rgb(255 224 160 / 0.3), transparent 72%),
+    linear-gradient(180deg, #2a0f01, #5a3004);
+}
+/* Sunrise: the last ground opens into daylight above the text. */
+html.no-webgl #contact {
+  padding-top: 60svh;
+  background:
+    radial-gradient(40% 34% at 92% 58%, rgb(255 148 102 / 0.55), transparent 72%),
+    radial-gradient(48% 40% at 66% 78%, rgb(255 214 130 / 0.5), transparent 72%),
+    linear-gradient(180deg, #5a3004, #7a4406 16svh, #ffc062 30svh, #fff3df 52svh, #ffffff 74svh, #dcefe8);
+}
+html.no-webgl .site-footer {
+  background: #dcefe8;
+}
+
+/* Reduced motion: rest states only. */
+html.reduced-motion *,
+html.reduced-motion *::before,
+html.reduced-motion *::after {
+  transition-duration: 0.01ms !important;
+  transition-delay: 0s !important;
+}
+html.reduced-motion .ltr {
+  transform: none !important;
+}

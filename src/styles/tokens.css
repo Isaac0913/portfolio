@@ -1,0 +1,95 @@
+@import '@fontsource-variable/anybody/wdth.css';
+@import '@fontsource-variable/hanken-grotesk';
+
+/* Width axis of the display face, registered so it can transition. */
+@property --w {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 118;
+}
+
+:root {
+  --font-display: 'Anybody Variable', 'Hanken Grotesk Variable', sans-serif;
+  --font-text: 'Hanken Grotesk Variable', system-ui, sans-serif;
+
+  --gutter: clamp(20px, 4.4vw, 84px);
+  --nav-h: 84px;
+  /* Open stretch of world between two sections. */
+  --travel: 36svh;
+
+  --text-s: 0.9375rem;
+  --text-m: clamp(1.0625rem, 0.98rem + 0.3vw, 1.25rem);
+  --text-l: clamp(1.25rem, 1.05rem + 0.85vw, 1.875rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --elastic: linear(0, 0.36 7%, 0.86 15%, 1.13 22%, 1.17 27%, 1.1 35%, 0.99 45%, 0.965 53%, 0.99 64%, 1.008 76%, 1);
+  color-scheme: dark;
+}
+
+/* Short laptop screens: spend the height on content. */
+@media (max-height: 720px) and (min-width: 768px) {
+  :root {
+    --nav-h: 68px;
+    --text-m: 1rem;
+    --text-l: 1.25rem;
+  }
+}
+
+/* Each world sets its ink. The html attribute drives page chrome; the section
+   ids keep their own, so two sections on screen never share the wrong ink. */
+:root,
+html[data-world='surface'],
+#hero {
+  --ground: #021416;
+  --haze: #0c5552;
+  --ink: #f2fbf7;
+  --ink-dim: #d6ece5;
+  --accent: #ff6b4a;
+  --on-accent: #021416;
+}
+html[data-world='close'],
+#about {
+  --ground: #03201d;
+  --haze: #16806f;
+  --ink: #f6fffb;
+  --ink-dim: #e0f6ed;
+  --accent: #ff8a5c;
+  --on-accent: #03201d;
+}
+html[data-world='dusk'],
+#stack {
+  --ground: #2a0a10;
+  --haze: #961f2b;
+  --ink: #fff3ea;
+  --ink-dim: #fbe3d6;
+  --accent: #ffb27a;
+  --on-accent: #2a0a10;
+}
+html[data-world='deep'],
+#projects {
+  --ground: #030c1c;
+  --haze: #0b3a68;
+  --ink: #f0f8ff;
+  --ink-dim: #d3e6f6;
+  --accent: #4fd6c4;
+  --on-accent: #030c1c;
+}
+html[data-world='ember'],
+#experience {
+  --ground: #2a0f01;
+  --haze: #c97c08;
+  --ink: #fff8e9;
+  --ink-dim: #faeaca;
+  --accent: #ffb52e;
+  --on-accent: #2a0f01;
+}
+html[data-world='daylight'],
+#contact,
+.site-footer {
+  --ground: #dcefe8;
+  --haze: #ffffff;
+  --ink: #06201f;
+  --ink-dim: #2b4844;
+  --accent: #e8472a;
+  --on-accent: #06201f;
+}

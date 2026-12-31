@@ -1,0 +1,234 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-text);
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  scrollbar-color: color-mix(in srgb, var(--ink) 45%, var(--ground)) var(--ground);
+  scrollbar-width: thin;
+}
+html[data-world='daylight'] {
+  color-scheme: light;
+}
+html.lenis {
+  height: auto;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  font-size: var(--text-m);
+  line-height: 1.5;
+  overflow-x: clip;
+}
+
+#world {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100lvh;
+  z-index: 0;
+}
+main,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+p {
+  text-wrap: pretty;
+  max-width: 62ch;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+button {
+  font: inherit;
+  color: inherit;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+canvas,
+svg {
+  display: block;
+}
+svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: square;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+main:focus,
+section:focus {
+  outline: none;
+}
+
+/* Display voice: wide elastic capitals. --w is the width axis. */
+.d {
+  font-family: var(--font-display);
+  font-variation-settings: 'wdth' var(--w);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+}
+
+/* A heading set as a block: each line is stretched along the width axis. */
+.fit__line {
+  display: block;
+  width: max-content;
+  font-variation-settings: 'wdth' var(--w);
+}
+
+.lead {
+  font-size: var(--text-l);
+  line-height: 1.32;
+  font-weight: 450;
+}
+
+.placeholder {
+  text-decoration: underline dashed 1px;
+  text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
+  text-underline-offset: 0.24em;
+}
+/* Short marks move to the next line whole. */
+:is(.lead, dd, .exp__where, .hero__lede, .stack__note) .placeholder {
+  white-space: nowrap;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: var(--gutter);
+  z-index: 60;
+  padding: 14px 20px;
+  border-radius: 2px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 650;
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: none;
+}
+
+/* Buttons */
+.btn {
+  --px: 50%;
+  --py: 50%;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 28px;
+  border: 1.5px solid color-mix(in srgb, var(--ink) 70%, transparent);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-weight: 650;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  overflow: clip;
+  transition: color 0.3s var(--ease-out), border-color 0.3s var(--ease-out);
+}
+/* Fill that opens from where the pointer entered. */
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: var(--ink);
+  clip-path: circle(0% at var(--px) var(--py));
+  transition: clip-path 0.55s var(--ease-out);
+}
+.btn__label {
+  position: relative;
+}
+.btn--solid {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+.btn--ink {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #f4fffa;
+}
+.btn--ink::before {
+  background: var(--accent);
+}
+.btn--icon {
+  width: 56px;
+  padding: 0;
+}
+.btn:active {
+  scale: 0.97;
+}
+.btn[aria-disabled='true'] {
+  opacity: 0.4;
+  cursor: default;
+}
+@media (hover: hover) {
+  .btn:not([aria-disabled='true']):hover {
+    color: var(--ground);
+    border-color: var(--ink);
+  }
+  .btn:not([aria-disabled='true']):hover::before {
+    clip-path: circle(150% at var(--px) var(--py));
+  }
+  .btn--ink:not([aria-disabled='true']):hover {
+    color: var(--on-accent);
+    border-color: var(--accent);
+  }
+}
