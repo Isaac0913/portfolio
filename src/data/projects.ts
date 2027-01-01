@@ -60,6 +60,17 @@ export const projects: Project[] = [
     placeholder: false,
   },
   {
+    id: 'keywitness',
+    title: 'KeyWitness',
+    year: '2027',
+    tags: ['Python', 'Testing', 'Open source'],
+    summary: 'A testing tool that catches a quiet bug: a cache that can show one customer another customer\'s data. It changes a value, asks the cache again and reports if the cache didn\'t notice.',
+    role: 'Personal project, open source',
+    image: 'projects/keywitness.jpg',
+    links: { code: 'https://github.com/Isaac0913/keywitness' },
+    placeholder: false,
+  },
+  {
     id: 'eris',
     title: 'Eris',
     year: '2026',
