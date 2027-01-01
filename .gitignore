@@ -1,16 +1,17 @@
 node_modules
 dist
-.impeccable/review
-.impeccable/mocks
-.taste-skill
-
 shots
 dev
 resume
-.claude
-.impeccable
 _archive
 ideas
-CONTRACT.md
-DESIGN.md
-PRODUCT.md
+
+# Settings of one machine
+.env
+.env.*
+
+# Private notes and local tool settings
+*.md
+!README.md
+.*/
+!.github/
