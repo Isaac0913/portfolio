@@ -13,6 +13,7 @@ I'm finishing my degree in Software Engineering at Asia Pacific University, and 
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [**Repo City**](https://repo-city-iz.vercel.app) | Turns any public GitHub project into a living 3D city, where every file is a building. | TypeScript, Three.js |
+| [**Break My Server**](https://github.com/Isaac0913/break-my-server) | Three real servers, drawn as colosseums. Kill any of them and no confirmed note is lost. [Watch the recording](https://portfolio-henna-six-57.vercel.app/projects/break-my-server.mp4). | TypeScript, Node.js, own Raft, Three.js |
 | **Nexus** | An attendance system that checks a changing code, the classroom network and the phone's location. Final-year project. | React, NestJS, PostgreSQL, Flutter |
 | [**KeyWitness**](https://github.com/Isaac0913/keywitness) | A testing tool that finds caches which could show one customer another customer's data. Open source. | Python, pytest |
 | [**Eris**](https://eris.ddac.cloud) | A live coding match for ten players. I worked on the backend, built both as a monolith and as serverless. Team project. | TypeScript, AWS |

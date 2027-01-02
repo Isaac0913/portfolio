@@ -11,6 +11,7 @@
  *   image       Optional picture for the slab, in public/ ("projects/my-app.jpg", 1280 x 867).
  *               It fills the glass without a title. Without one the slab gets a drawn cover.
  *   links.live  Optional URL of the running project. Only shown when set.
+ *   links.video Optional recording, in public/ or a URL. Only shown when set.
  *   links.code  Optional URL of the repository. Only shown when set.
  *   placeholder Set to false once the entry describes a real project. While true the text
  *               is marked with a dashed underline so it is easy to spot.
@@ -24,7 +25,7 @@ export interface Project {
   summary: string;
   role: string;
   image?: string;
-  links: { live?: string; code?: string };
+  links: { live?: string; video?: string; code?: string };
   placeholder: boolean;
 }
 
@@ -46,6 +47,17 @@ export const projects: Project[] = [
     role: 'Personal project',
     image: 'projects/repo-city.jpg',
     links: { live: 'https://repo-city-iz.vercel.app/' },
+    placeholder: false,
+  },
+  {
+    id: 'break-my-server',
+    title: 'Break My Server',
+    year: '2027',
+    tags: ['Backend', 'Node.js', 'TypeScript', 'Three.js'],
+    summary: 'Three real servers, drawn as colosseums. Kill one and it collapses, its visitors run to the others, and they elect a new leader without losing a single confirmed note. The Raft algorithm behind it is written from scratch.',
+    role: 'Personal project',
+    image: 'projects/break-my-server.jpg',
+    links: { video: 'projects/break-my-server.mp4', code: 'https://github.com/Isaac0913/break-my-server' },
     placeholder: false,
   },
   {

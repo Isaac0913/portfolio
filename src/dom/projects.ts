@@ -62,10 +62,11 @@ function render(project: Project, index: number): HTMLLIElement {
   tags.append(...project.tags.map((tag) => text('li', '', tag, false)));
   body.append(tags);
 
-  if (project.links.live || project.links.code) {
+  if (project.links.live || project.links.video || project.links.code) {
     const links = document.createElement('p');
     links.className = 'project__links';
     if (project.links.live) links.append(link(project.links.live, 'Open project', title));
+    if (project.links.video) links.append(link(project.links.video, 'Watch the recording', title));
     if (project.links.code) links.append(link(project.links.code, 'Read the code', title));
     body.append(links);
   }
